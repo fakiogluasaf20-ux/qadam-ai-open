@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://qadam-ai.ai.studio/sitemap.xml

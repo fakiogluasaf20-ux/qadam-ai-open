@@ -1,0 +1,6 @@
+{
+  "name": "Qadam AI - Қадам AI",
+  "description": "Умный трекер понимания школьной программы РК и ИИ-подготовка к СОР/СОЧ/экзаменам",
+  "requestFramePermissions": ["microphone"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

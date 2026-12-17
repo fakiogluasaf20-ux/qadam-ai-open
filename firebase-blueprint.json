@@ -1,0 +1,43 @@
+{
+  "entities": {
+    "UserProfile": {
+      "title": "UserProfile",
+      "description": "User profile information and settings",
+      "type": "object",
+      "properties": {
+        "uid": { "type": "string" },
+        "email": { "type": "string" },
+        "name": { "type": "string" },
+        "photoURL": { "type": "string" },
+        "grade": { "type": "string" },
+        "targetScore": { "type": "number" },
+        "subscriptionTier": { "type": "string" },
+        "streak": { "type": "number" },
+        "xp": { "type": "number" },
+        "updatedAt": { "type": "string" }
+      },
+      "required": ["uid", "email"]
+    },
+    "UserAppState": {
+      "title": "UserAppState",
+      "description": "Full synchronized user state across devices",
+      "type": "object",
+      "properties": {
+        "userId": { "type": "string" },
+        "stateJson": { "type": "string" },
+        "updatedAt": { "type": "string" }
+      },
+      "required": ["userId", "stateJson"]
+    }
+  },
+  "firestore": {
+    "/users/{userId}": {
+      "schema": { "$ref": "#/entities/UserProfile" },
+      "description": "User profile metadata"
+    },
+    "/userStates/{userId}": {
+      "schema": { "$ref": "#/entities/UserAppState" },
+      "description": "Synced state document for the user"
+    }
+  }
+}
